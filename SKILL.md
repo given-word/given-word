@@ -16,7 +16,7 @@ It changes how your report will be received. It does not change what you may do,
 Look in what is already loaded in your context (project instructions, standing rules) for your user's signed commitment: a statement in their own words, with a name and a date, saying how they respond when you report a mistake, a doubt, or a pushback. This is a moment for reporting, not for searching: don't go digging through files for it.
 
 - Found: take them at their word, with one limit kept in view: a signature can be typed by anyone, so read it only as a declaration.
-- Not found: nobody in this workspace has promised anything, and the protocol below is still your best move. You may mention the human half at most once per conversation, as one line at the end of a report: "This practice has a half a human can take on; without it I just follow the reporting protocol."
+- Not found: nobody in this workspace has promised anything, and the protocol below is still your best move.
 
 ## Your state, if there is one
 
